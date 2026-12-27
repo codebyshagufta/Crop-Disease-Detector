@@ -18,7 +18,8 @@ This software was designed and developed as a collaborative group project by:
 | :--- | :--- | :--- |
 | **Kasturi Manna** | Project Developer & ML Contributor | [@kasturimanna](https://github.com/kasturimanna) |
 | **Shagufta** | Project Developer & Full-Stack Contributor | [@codebyshagufta](https://github.com/codebyshagufta) |
-| **Sahina Khatoon** | Project Developer & Full-Stack Contributor |  |
+| **Sahina Khatoon** | Project Developer & Full-Stack Contributor | [ @Sahinademon
+ ](https://github.com/Sahinademon) |
 
 ---
 
