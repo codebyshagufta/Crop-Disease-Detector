@@ -1,0 +1,26 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "🚀 Run CropDoctor Web App (Flask)",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/CropDoctor/app.py",
+      "cwd": "${workspaceFolder}/CropDoctor",
+      "console": "integratedTerminal",
+      "env": {
+        "FLASK_ENV": "development",
+        "PYTHONUNBUFFERED": "1"
+      },
+      "jinja": true
+    },
+    {
+      "name": "🏋️ Train Model (YOLO11)",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/CropDoctor/train_model.py",
+      "cwd": "${workspaceFolder}/CropDoctor",
+      "console": "integratedTerminal"
+    }
+  ]
+}

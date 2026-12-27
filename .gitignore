@@ -1,0 +1,28 @@
+# Virtual Environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python Bytecode & Caches
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Large Datasets (Images & Labels)
+PlantDataset_YOLO11/
+Dataset/
+temp_subsample/
+
+# User Uploaded Static Files
+CropDoctor/static/uploads/*
+!CropDoctor/static/uploads/.gitkeep
+
+# SQLite local databases (optional - keep state clean)
+# CropDoctor/database.db
+
+# OS & IDE Files
+.DS_Store
+Thumbs.db
+.idea/
